@@ -30,7 +30,7 @@ function App() {
       setError("");
 
       const response = await axios.get(
-        "http://localhost:5173/api/todo"
+        "https://mern-todo-app-9ph8.onrender.com/api/todo"
       );
 
       setTodos(response.data.todos);
@@ -94,7 +94,7 @@ function App() {
       setSuccess("");
 
       await axios.delete(
-        `http://localhost:5173/api/todo/${id}`
+        `https://mern-todo-app-9ph8.onrender.com/api/todo/${id}`
       );
 
       await fetchTodos();
@@ -122,7 +122,7 @@ function App() {
       setSuccess("");
 
       await axios.patch(
-        `http://localhost:5173/api/todo/${id}`,
+        `https://mern-todo-app-9ph8.onrender.com/api/todo/${id}`,
         {
           status: "completed"
         }
@@ -169,7 +169,7 @@ function App() {
       if (isEditing) {
 
         await axios.patch(
-          `http://localhost:5173/api/todo/${editId}`,
+          `https://mern-todo-app-9ph8.onrender.com/api/todo/${editId}`,
           {
             title,
             description,
@@ -183,7 +183,7 @@ function App() {
       } else {
 
         await axios.post(
-          "http://localhost:5173/api/todo",
+          "https://mern-todo-app-9ph8.onrender.com/api/todo",
           {
             title,
             description,
