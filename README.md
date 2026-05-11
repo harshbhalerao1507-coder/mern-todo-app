@@ -172,4 +172,4 @@ Name: Harsh Bhalerao
 
 Assignment: MERN Stack To-Do List Application
 
-Simple. Clean. Believable student README. Not “AI-generated corporate documentation for a todo app handling 40 million users daily.”
+
